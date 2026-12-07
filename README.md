@@ -128,19 +128,6 @@ handlers/
 | Бот не запускается, `TOKEN` пустой | Файл `.env` должен лежать рядом с `index.js` и называться именно `.env` |
 | Неверный токен | Удалите файл `.env` и запустите `start-bot.bat` заново |
 
-## Безопасность
-
-- Никогда не публикуйте `.env` и `santa.sqlite`: добавьте их в `.gitignore`.
-- Если токен попал в чужие руки, сразу сбросьте его в Developer Portal (**Reset Token**) и обновите `.env`.
-
-Рекомендуемый `.gitignore`:
-
-```
-node_modules
-node-portable
-.env
-santa.sqlite
-```
 
 ## Лицензия
 
